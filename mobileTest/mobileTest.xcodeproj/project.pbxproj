@@ -1,0 +1,293 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000001 /* AppDelegate.swift */; };
+		B1000002 /* Booking.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000002 /* Booking.swift */; };
+		B1000003 /* BookingDataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000003 /* BookingDataError.swift */; };
+		B1000004 /* BookingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000004 /* BookingService.swift */; };
+		B1000005 /* BookingCacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000005 /* BookingCacheStore.swift */; };
+		B1000006 /* BookingDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000006 /* BookingDataProvider.swift */; };
+		B1000007 /* BookingListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000007 /* BookingListViewModel.swift */; };
+		B1000008 /* BookingListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000008 /* BookingListViewController.swift */; };
+		B1000009 /* booking.json in Resources */ = {isa = PBXBuildFile; fileRef = F1000009 /* booking.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E1000001 /* mobileTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mobileTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F1000002 /* Booking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Booking.swift; sourceTree = "<group>"; };
+		F1000003 /* BookingDataError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingDataError.swift; sourceTree = "<group>"; };
+		F1000004 /* BookingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingService.swift; sourceTree = "<group>"; };
+		F1000005 /* BookingCacheStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingCacheStore.swift; sourceTree = "<group>"; };
+		F1000006 /* BookingDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingDataProvider.swift; sourceTree = "<group>"; };
+		F1000007 /* BookingListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingListViewModel.swift; sourceTree = "<group>"; };
+		F1000008 /* BookingListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingListViewController.swift; sourceTree = "<group>"; };
+		F1000009 /* booking.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = booking.json; sourceTree = "<group>"; };
+		F1000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C1000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G1000001 = {
+			isa = PBXGroup;
+			children = (
+				G1000002 /* mobileTest */,
+				G1000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G1000002 /* mobileTest */ = {
+			isa = PBXGroup;
+			children = (
+				F1000001 /* AppDelegate.swift */,
+				G1000004 /* Models */,
+				G1000005 /* Data */,
+				G1000006 /* UI */,
+				G1000007 /* Resources */,
+				F1000010 /* Info.plist */,
+			);
+			path = mobileTest;
+			sourceTree = "<group>";
+		};
+		G1000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E1000001 /* mobileTest.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G1000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1000002 /* Booking.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G1000005 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F1000003 /* BookingDataError.swift */,
+				F1000004 /* BookingService.swift */,
+				F1000005 /* BookingCacheStore.swift */,
+				F1000006 /* BookingDataProvider.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		G1000006 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F1000007 /* BookingListViewModel.swift */,
+				F1000008 /* BookingListViewController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G1000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F1000009 /* booking.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T1000001 /* mobileTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L1000003 /* Build configuration list for PBXNativeTarget "mobileTest" */;
+			buildPhases = (
+				S1000001 /* Sources */,
+				C1000001 /* Frameworks */,
+				R1000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = mobileTest;
+			productName = mobileTest;
+			productReference = E1000001 /* mobileTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P1000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T1000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = L1000001 /* Build configuration list for PBXProject "mobileTest" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G1000001;
+			productRefGroup = G1000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T1000001 /* mobileTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R1000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000009 /* booking.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S1000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000001 /* AppDelegate.swift in Sources */,
+				B1000002 /* Booking.swift in Sources */,
+				B1000003 /* BookingDataError.swift in Sources */,
+				B1000004 /* BookingService.swift in Sources */,
+				B1000005 /* BookingCacheStore.swift in Sources */,
+				B1000006 /* BookingDataProvider.swift in Sources */,
+				B1000007 /* BookingListViewModel.swift in Sources */,
+				B1000008 /* BookingListViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		X1000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		X1000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		X1000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NMZXN8YJ2P;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = mobileTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hjai.example.mobileTest2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		X1000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NMZXN8YJ2P;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = mobileTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hjai.example.mobileTest2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L1000001 /* Build configuration list for PBXProject "mobileTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X1000001 /* Debug */,
+				X1000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L1000003 /* Build configuration list for PBXNativeTarget "mobileTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X1000003 /* Debug */,
+				X1000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P1000001 /* Project object */;
+}
